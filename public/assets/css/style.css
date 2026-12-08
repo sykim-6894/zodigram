@@ -3,6 +3,7 @@
 :root {
   --paper: #F4F0E8;
   --paper-2: #ECE6DA;
+  --paper-0: #FFFFFF;
   --ink: #1E1C19;
   --ink-2: #57524A;
   --ink-3: #8C8577;
@@ -31,6 +32,7 @@
   :root {
     --paper: #191816;
     --paper-2: #23211E;
+    --paper-0: #2B2825;
     --ink: #ECE6DA;
     --ink-2: #B5AD9E;
     --ink-3: #7F786C;
@@ -688,6 +690,8 @@ fieldset.field legend em { font-style: normal; color: var(--ink-3); margin-left:
 .cal-cell.hi { background: color-mix(in srgb, var(--el-wood) var(--t, 12%), transparent); }
 .cal-cell.lo { background: color-mix(in srgb, var(--east) var(--t, 8%), transparent); }
 .cal-cell.sel.hi, .cal-cell.sel.lo { box-shadow: inset 0 0 0 1px var(--ink-2); }
+/* 오늘 칸은 점수 색 없이 흰 바탕, 날짜 숫자의 검은 원으로만 표시 */
+.cal-cell.today, .cal-cell.today.hi, .cal-cell.today.lo, .cal-cell.today.sel { background: var(--paper-0); }
 .cal-legend .lg { width: 16px; height: 12px; border-radius: 2px; border: 1px solid var(--rule); }
 .cal-legend .lg.hi { background: color-mix(in srgb, var(--el-wood) 22%, transparent); }
 .cal-legend .lg.lo { background: color-mix(in srgb, var(--east) 12%, transparent); }
